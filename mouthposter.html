@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Let Your Voice Be Heard</title>
+
+    <!-- P5.JS LIBRARY -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background-color: #dedbd5;
+        }
+
+        canvas {
+            display: block;
+
+            width: auto !important;
+            height: auto !important;
+
+            max-width: 100%;
+            max-height: calc(100vh - 40px);
+
+            aspect-ratio: 11 / 17;
+
+            box-shadow: 0 5px 25px
+                rgba(0, 0, 0, 0.15);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <script>
+    Promise.all([
+        document.fonts.load('400 60px "Courier Prime"'),
+        document.fonts.load('700 60px "Courier Prime"')
+    ]).then(() => {
+        const script = document.createElement("script");
+        script.src = "mouthposter.js";
+        document.body.appendChild(script);
+    });
+</script>
+
+</body>
+
+</html>

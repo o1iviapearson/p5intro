@@ -135,7 +135,7 @@ function drawFlower(flower) {
       0, -length * 0.92
     );
 
-    // Branching veins
+    
     for (let v = 1; v < 6; v++) {
 
       let y = -length * (v / 7);
@@ -165,7 +165,7 @@ function drawFlower(flower) {
 
   circle(0, 0, flower.size * 0.12);
 
-  // Stamens
+
   for (let stamen of flower.stamens) {
 
     stroke(255, 255, 245, 180);
@@ -216,8 +216,7 @@ function mouseDragged() {
       lastFlowerY
     );
 
-    // Only create a new flower after moving
-    // a certain distance
+   
     if (distance > flowerSpacing) {
 
       createFlower(mouseX, mouseY);
