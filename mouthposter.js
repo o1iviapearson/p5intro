@@ -87,7 +87,7 @@ function preload() {
 
     for (let i = 1; i <= 11; i++) {
         mouthImages.push(
-            loadImage(`images/mouth${i}.png`)
+            loadImage(`images/Mouth${i}.png`)
         );
     }
 
@@ -879,3 +879,4 @@ function keyPressed() {
         );
     }
 }
+44
