@@ -275,7 +275,7 @@ function generateTypography() {
     words = [
 
         {
-            word: "LET",
+            word: "MAKE",
             x: 490,
             y: 445,
             size: 42,
@@ -287,31 +287,24 @@ function generateTypography() {
             x: 505,
             y: 515,
             size: 48,
-            rotation: -0.18
+            rotation: 0.20
         },
 
         {
             word: "VOICE",
-            x: 420,
+            x: 415,
             y: 625,
             size: 105,
             rotation: -0.15
         },
 
-        {
-            word: "BE",
-            x: 230,
-            y: 735,
-            size: 55,
-            rotation: 0.08
-        },
 
         {
             word: "HEARD",
             x: 365,
-            y: 830,
+            y: 820,
             size: 100,
-            rotation: -0.12
+            rotation: 0.12
         }
 
     ];
